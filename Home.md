@@ -14,4 +14,6 @@ Install Node.js® and npm if they are not already on your machine.
 Angular 4+ drops support of glyphicon, so need to use font-awesome  
 -> npm install font-awesome --save
 
+-> npm install @angular/flex-layout --save
+
 
