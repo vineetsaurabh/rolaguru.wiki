@@ -13,4 +13,6 @@ Install Node.js® and npm if they are not already on your machine.
 
 -> npm install @angular/flex-layout --save
 
+-> npm install material-design-icons --save
+
 
