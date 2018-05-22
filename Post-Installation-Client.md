@@ -1,6 +1,6 @@
 cd C:/projects/rolaguru/client
 
--> `npm install -g @angular/cli`  
+-> npm install -g @angular/cli  
 
 -> npm install ngx-toastr --save  
 
