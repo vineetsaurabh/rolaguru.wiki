@@ -1,6 +1,6 @@
 cd C:/projects/rolaguru/client
 
--> npm install -g @angular/cli
+`-> npm install -g @angular/cli
 
 -> npm install ngx-toastr --save
 
@@ -11,4 +11,4 @@ cd C:/projects/rolaguru/client
 
 -> npm install @angular/flex-layout --save
 
--> npm install material-design-icons --save
+-> npm install material-design-icons --save`
