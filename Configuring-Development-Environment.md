@@ -1,0 +1,37 @@
+Folder Structure
+* C:
+* * apps
+* * * eclipse
+* * * gradle
+* * * java
+* * * * jdk
+* * * * jre
+* * * Microsoft VS Code
+* * * MySQL
+* * * node
+* * projects
+* * * rolaguru
+* * * * client
+* * * * server
+
+
+Java
+* [Java](https://java.com/en/download/)
+
+Build Tools 
+* [Node](https://nodejs.org/en/download/)
+* [Gradle](https://gradle.org/)
+
+SCM
+* [Github Desktop](https://desktop.github.com/)
+
+IDE
+* [Eclipse IDE for Java EE Developers](https://www.eclipse.org/downloads/packages/)
+* [Visual Studio Code](https://code.visualstudio.com/)
+
+Database
+* [MySQL](https://dev.mysql.com/downloads/installer/)
+
+
+
+
