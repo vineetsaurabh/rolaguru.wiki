@@ -1,7 +1,7 @@
 Folder Structure
 * C:
-* * apps
-* * * eclipse
+** apps
+*** eclipse
 * * * gradle
 * * * java
 * * * * jdk
