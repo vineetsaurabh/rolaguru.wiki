@@ -1,12 +1,12 @@
-# To Build Server  
+### To Build Server  
 cd c:/projects/rolaguru/server  
 gradle build  
 
-# To Run Server  
+### To Run Server  
 cd c:/projects/rolaguru/server  
 gradle bootRun  
 
 
-# To Run Client  
+### To Run Client  
 cd c:/projects/rolaguru/client  
 ng serve  
