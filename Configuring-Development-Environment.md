@@ -31,6 +31,12 @@ IDE
 
 Database
 * [MySQL](https://dev.mysql.com/downloads/installer/)
+ (mysql-installer-web-community)
+* * Connector C++
+* * Connector ODBC
+* * MySQL Server
+* * MySQL Shell
+* * MySQL Utilities
 
 
 
