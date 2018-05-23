@@ -5,6 +5,7 @@ ng new client
 
 -> npm install bootstrap --save  
 
+
 -> npm install ngx-toastr --save  
 
 -> npm install @angular/animations --save  
