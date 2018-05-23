@@ -5,6 +5,8 @@ ng new client
 
 -> npm install bootstrap --save  
 
+-> npm install rxjs --save  
+-> npm install rxjs-compat --save  
 
 -> npm install ngx-toastr --save  
 
