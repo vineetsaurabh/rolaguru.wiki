@@ -3,11 +3,11 @@ Login to MySQL Command Line Client with your password.
 create database   
 mysql> create database rolaguru;   
 
-mysql> insert into users (userid, email, first_name, last_name, password, active, username) values (1, "test@test.com", "Test", "Everything", "$2b$10$hZ7gpUyVcTILWt9uwoisy.0yvYax7VMGl/Dk2ngiVxWBSpahAmbVu", 0, "test");
+mysql> insert into users (userid, email, first_name, last_name, password, active, username) values (1, "test.everything@rolaface.com", "Test", "Everything", "$2a$10$5b3.nip1Gu5lp9ln/3L0uOoO3BIZRExrIMX2inRSEMfSzGu6HW09O", 1, "Test Everything");
 
 This will create a user with below credential -  
-username = test  
-password = 123  
+username = _Test Everything_  
+password = _123_  
 
 Update [application.properties](https://github.com/vineetsaurabh/rolaguru/blob/master/server/src/main/resources/application.properties) as below -  
 
