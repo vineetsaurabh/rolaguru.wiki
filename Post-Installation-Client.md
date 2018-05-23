@@ -1,4 +1,6 @@
-cd C:/projects/rolaguru/client
+cd C:/projects/rolaguru
+ng new client
+
 
 -> npm install -g @angular/cli  
 
