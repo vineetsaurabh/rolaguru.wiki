@@ -9,6 +9,8 @@ ng new client
 -> npm install rxjs-compat --save  
 
 -> npm install ngx-toastr --save  
+-> npm install font-awesome --save  
+-> npm install material-design-icons --save  
 
 -> npm install @angular/animations --save  
 
@@ -17,4 +19,3 @@ ng new client
 
 -> npm install @angular/flex-layout --save  
 
--> npm install material-design-icons --save  
