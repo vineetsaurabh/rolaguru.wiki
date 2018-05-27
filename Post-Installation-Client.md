@@ -16,9 +16,11 @@ npm install @angular/flex-layout --save
 npm install ngx-bootstrap --save  
 npm install ngx-editor --save  
 
+----
 Modify
 .angular-cli.json to add below styles -
 
 "styles": [  
         "../node_modules/ngx-toastr/toastr.css",  
         "../node_modules/font-awesome/scss/font-awesome.scss",  
+----
