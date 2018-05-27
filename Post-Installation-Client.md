@@ -23,4 +23,5 @@ Modify
 "styles": [  
         "../node_modules/ngx-toastr/toastr.css",  
         "../node_modules/font-awesome/scss/font-awesome.scss",  
+
 ----
