@@ -1,7 +1,14 @@
 npm install -g @angular/cli  
 
+---
+
 cd C:/projects/rolaguru  
-ng new client
+
+rd /s /q client  
+
+----
+
+ng new client  
 
 npm install bootstrap --save  
 npm install rxjs --save  
@@ -25,3 +32,6 @@ Modify
         "../node_modules/font-awesome/scss/font-awesome.scss",  
 
 ----
+
+Take git pull  
+fix .gitignore  
