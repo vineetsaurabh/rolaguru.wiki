@@ -22,6 +22,8 @@ npm install --save hammerjs
 npm install @angular/flex-layout --save  
 npm install ngx-bootstrap --save  
 npm install ngx-editor --save  
+npm install moment --save  
+
 
 ----
 Modify
