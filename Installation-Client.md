@@ -17,12 +17,12 @@ npm install ngx-toastr --save
 npm install font-awesome --save  
 npm install material-design-icons --save  
 npm install @angular/animations --save  
-npm install --save @angular/material @angular/cdk   
-npm install --save hammerjs  
+npm install @angular/material @angular/cdk --save    
+npm install hammerjs --save   
 npm install @angular/flex-layout --save  
 npm install ngx-bootstrap --save  
 npm install ngx-editor --save  
-npm install moment --save  
+npm install angular2-moment --save    
 
 
 ----
