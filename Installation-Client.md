@@ -38,6 +38,8 @@ Modify
 environment.ts to add below property  
 export const environment = {  
   baseUrl: 'http://localhost:8080'
+
+or the port number of your server.
 ----
 
 Take git pull  
