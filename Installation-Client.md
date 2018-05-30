@@ -28,12 +28,16 @@ npm install xlsx --save
 
 ----
 Modify
-.angular-cli.json to add below styles -
+angular-cli.json to add below styles -
 
 "styles": [  
-        "../node_modules/ngx-toastr/toastr.css",  
-        "../node_modules/font-awesome/scss/font-awesome.scss",  
+        "./node_modules/ngx-toastr/toastr.css",  
+        "./node_modules/font-awesome/scss/font-awesome.scss",  
 
+Modify  
+environment.ts to add below property  
+export const environment = {  
+  baseUrl: 'http://localhost:8080'
 ----
 
 Take git pull  
