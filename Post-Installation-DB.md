@@ -14,3 +14,8 @@ Update [application.properties](https://github.com/vineetsaurabh/rolaguru/blob/m
 spring.datasource.url=jdbc:mysql://localhost:3306/rolaguru?useSSL=false  
 spring.datasource.username=<username>  
 spring.datasource.password=<password>  
+
+----
+
+If login not working  
+Try **CTRL + R** on windows
