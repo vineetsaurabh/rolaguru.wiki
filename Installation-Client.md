@@ -9,6 +9,7 @@ rd /s /q client
 ----
 
 ng new client  
+cd client  
 
 npm install bootstrap --save  
 npm install rxjs --save  
