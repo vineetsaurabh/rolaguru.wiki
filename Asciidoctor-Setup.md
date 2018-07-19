@@ -9,6 +9,7 @@ Please make sure you check the Option "Add Ruby executable to your path" during 
 Now open a Windows Command Shell (WIN + type CMD) and install the asciidoctor gem:
 
 `gem install asciidoctor`
+
 `asciidoctor --version`
 should show something like:
 
