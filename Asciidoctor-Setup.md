@@ -1,9 +1,12 @@
+For ascii documentation refer [this](https://asciidoctor.org/docs/)page.
+
 # Installation on Windows
 Usually Windows will not have ruby installed. Thus first you have to install Ruby:
 
 Download the rubyinstaller under https://rubyinstaller.org/ then execute the file and install it.
 
 Please make sure you check the Option "Add Ruby executable to your path" during installation routine!!! Otherwise Windows cannot call the ruby command!!!
+
 
 
 Now open a Windows Command Shell (WIN + type CMD) and install the asciidoctor gem:
