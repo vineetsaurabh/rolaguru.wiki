@@ -1,4 +1,4 @@
-For ascii documentation refer [this](https://asciidoctor.org/docs/)page.
+For ascii documentation refer [this](https://asciidoctor.org/docs/) page.
 
 # Installation on Windows
 Usually Windows will not have ruby installed. Thus first you have to install Ruby:
