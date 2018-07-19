@@ -22,27 +22,4 @@ should show something like:
 Open a text editor or asciidoc editor of your choice, or use plugins in development tools.
 
 E.g. you have a Use case description like:
-
-```[cols="1,3a"]```
-```|===```
-```|Name|Very nice use case```
-```|Actor|Fantastic user```
-```|Description|Blablabla```
-```|Precondition|Blablabla```
-```|Scenario|```
-```. Step```
-```. Another step```
-```. Yet another step```
-```|Result|Blablabla```
-```|Exceptions|Blablabla```
-```|===```
-You save that file as usecase.adoc.
-
-Now open your (Bash|Terminal|Command) Line and type:
-
-asciidoctor usecase.adoc
-Now a HTML file will be created named usecase.html.
-
-If there are some errors returned with line numbers given where it occurs, correct them and rerun the command.
-
-That’s it.
+Please refer [this](https://prj2.fontysvenlo.org/install_asciidoctor.html#_how_to_convert_an_adoc_file_to_html) for ascii doc code.
