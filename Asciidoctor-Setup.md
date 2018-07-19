@@ -23,19 +23,19 @@ Open a text editor or asciidoc editor of your choice, or use plugins in developm
 
 E.g. you have a Use case description like:
 
-[cols="1,3a"]
-|===
-|Name|Very nice use case
-|Actor|Fantastic user
-|Description|Blablabla
-|Precondition|Blablabla
-|Scenario|
-. Step
-. Another step
-. Yet another step
-|Result|Blablabla
-|Exceptions|Blablabla
-|===
+`[cols="1,3a"]`
+`|===`
+`|Name|Very nice use case`
+`|Actor|Fantastic user`
+`|Description|Blablabla`
+`|Precondition|Blablabla`
+`|Scenario|`
+`. Step`
+`. Another step`
+`. Yet another step`
+`|Result|Blablabla`
+`|Exceptions|Blablabla`
+`|===`
 You save that file as usecase.adoc.
 
 Now open your (Bash|Terminal|Command) Line and type:
