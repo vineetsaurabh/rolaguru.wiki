@@ -10,3 +10,8 @@
 ### To Run Client    
 `cd c:/projects/rolaguru/client`  
 `ng serve`    
+
+----
+
+If login not working  
+Try **CTRL + R** on windows
