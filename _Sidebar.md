@@ -6,6 +6,6 @@ Configuring Development Environment
 
 1. [Post Installation DB](https://github.com/vineetsaurabh/rolaguru/wiki/Post-Installation-DB) 
 
-1. [Run the application](https://github.com/vineetsaurabh/rolaguru/wiki/Ru5. n-the-application) 
+1. [Run the application](https://github.com/vineetsaurabh/rolaguru/wiki/Run-the-application) 
 
 1. [Asciidoctor Setup](https://github.com/vineetsaurabh/rolaguru/wiki/Asciidoctor-Setup)
