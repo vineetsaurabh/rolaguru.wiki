@@ -1,6 +1,6 @@
 Configuring Development Environment
 
-1. [Softwares and Tools Setup](https://github.com/vineetsaurabh/rolaguru/wiki/Development-tools-and-softwares-setup) 
+1. [Softwares and Tools Setup](https://github.com/vineetsaurabh/rolaguru/wiki/Softwares-and-Tools-Setup) 
 
 1. [Installation Client](https://github.com/vineetsaurabh/rolaguru/wiki/Installation-Client) 
 
