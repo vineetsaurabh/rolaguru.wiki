@@ -35,7 +35,7 @@ fix .gitignore
 
 ----
 Modify
-angular-cli.json to add below styles -
+angular.json (or angular-cli.json) to add below styles -
 
 "styles": [  
         "./node_modules/ngx-toastr/toastr.css",  
