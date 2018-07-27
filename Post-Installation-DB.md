@@ -26,8 +26,3 @@ mysql> insert into users (userid, email, first_name, last_name, password, active
 This will create a user with below credential -  
 username = _Test Everything_  
 password = _123_   
-
-----
-
-If login not working  
-Try **CTRL + R** on windows
