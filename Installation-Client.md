@@ -27,6 +27,11 @@ npm install angular2-moment --save
 npm install file-saver --save  
 npm install xlsx --save  
 
+----
+
+Discard all changes in github desktop client  
+Take git pull  
+fix .gitignore  
 
 ----
 Modify
@@ -42,7 +47,4 @@ export const environment = {
   baseUrl: 'http://localhost:8080'
 
 or the port number of your server.
-----
-
-Take git pull  
-fix .gitignore  
+----  
