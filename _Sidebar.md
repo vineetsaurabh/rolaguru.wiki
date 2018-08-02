@@ -9,3 +9,5 @@ Configuring Development Environment
 1. [Run the Application](https://github.com/vineetsaurabh/rolaguru/wiki/Run-the-application) 
 
 1. [Asciidoctor Setup](https://github.com/vineetsaurabh/rolaguru/wiki/Asciidoctor-Setup)
+
+1. [Running Application on Cloud](https://github.com/vineetsaurabh/rolaguru/wiki/Running-application-on-Cloud)
