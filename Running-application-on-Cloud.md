@@ -10,7 +10,7 @@ sudo vi environment.ts
 
 change baseUrl: 
 
-<Public DNS (IPv4)>:port of server instance
+http://<Public DNS (IPv4)>:port of server instance
 
 ./runClient
 enter <Public DNS (IPv4)> of client instance
