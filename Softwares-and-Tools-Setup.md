@@ -3,6 +3,7 @@ Folder Structure
 * * apps
 * * * eclipse
 * * * gradle
+* * * git
 * * * java
 * * * * jdk
 * * * * jre
@@ -23,6 +24,7 @@ Build Tools
 * [Gradle](https://gradle.org/)
 
 SCM
+* [Git](https://git-scm.com/download/win)
 * [Github Desktop](https://desktop.github.com/)
 
 IDE
