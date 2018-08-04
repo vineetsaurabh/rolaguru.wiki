@@ -12,7 +12,7 @@ spring.datasource.password=<password>
 Run Web Server  
 JPA will create tables in db  
 
-cd c:/projects/rolaguru/server
+cd c:/projects/rolaguru/server  
 gradle build  
 gradle bootRun  
 
