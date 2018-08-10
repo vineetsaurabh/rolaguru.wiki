@@ -7,9 +7,8 @@ gradle bootRun
 
 sudo vi rolaguru/client/src/environments/environment.ts
 
-change baseUrl: 
-
+change baseUrl:  
 http://<Public DNS (IPv4)>:port of server instance
 
-./runClient
+./rolaguru/runClient
 enter <Public DNS (IPv4)> of client instance
