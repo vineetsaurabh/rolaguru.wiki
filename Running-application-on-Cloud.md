@@ -5,8 +5,7 @@ gradle bootRun
 
 ### Client Instance  
 
-cd /rolaguru/client/src/environments/
-sudo vi environment.ts
+sudo vi rolaguru/client/src/environments/environment.ts
 
 change baseUrl: 
 
