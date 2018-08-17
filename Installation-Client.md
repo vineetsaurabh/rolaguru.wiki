@@ -27,6 +27,7 @@ npm install angular2-moment --save
 npm install file-saver --save  
 npm install xlsx --save  
 npm install chart.js --save  
+npm install chart.piecelabel.js --save  
 
 ----
 
