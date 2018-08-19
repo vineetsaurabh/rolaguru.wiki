@@ -21,7 +21,7 @@ mysql> show tables;
 
 in order to verify if all tables has been created  
 
-mysql> insert into users (userid, email, first_name, last_name, password, active, username) values (1, "test.everything@rolaface.com", "Test", "Everything", "$2a$10$5b3.nip1Gu5lp9ln/3L0uOoO3BIZRExrIMX2inRSEMfSzGu6HW09O", 1, "Test Everything");
+mysql> insert into users (userid, email, first_name, last_name, password, active, username, phone) values (1, "test.everything@rolaface.com", "Test", "Everything", "$2a$10$5b3.nip1Gu5lp9ln/3L0uOoO3BIZRExrIMX2inRSEMfSzGu6HW09O", 1, "Test Everything", "9999999999");  
 
 This will create a user with below credential -  
 username = _Test Everything_  
