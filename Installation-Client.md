@@ -28,6 +28,7 @@ npm install file-saver --save
 npm install xlsx --save  
 npm install chart.js --save  
 npm install chart.piecelabel.js --save  
+npm install jspdf --save  
 
 ----
 
@@ -42,6 +43,12 @@ angular.json (or angular-cli.json) to add below styles -
 "styles": [  
         "./node_modules/ngx-toastr/toastr.css",  
         "./node_modules/font-awesome/scss/font-awesome.scss",  
+
+and below scripts -  
+
+"scripts": [
+	"./node_modules/jspdf/dist/jspdf.min.js",  
+
 
 Modify  
 environment.ts to add below property  
