@@ -41,4 +41,5 @@ To Install a native PDF converter for AsciiDoc - Asciidoctor PDF:
 To generate pdf -
 
 `C:\projects\projectname\docs\src\content>asciidoctor-pdf adminguide.ad -a imagesdir=../asset/img`
+
 You should get the file adminguide.pdf in the same directory.
