@@ -24,7 +24,7 @@ should show something like:
 # How to convert an adoc file to html
 Open a text editor or asciidoc editor of your choice, or use plugins in development tools.
 
-C:\projects\projectname\docs>gradle asciidoc
+`C:\projects\projectname\docs>gradle asciidoc`
 
 E.g. you have a Use case description like:
 Please refer [this](https://prj2.fontysvenlo.org/install_asciidoctor.html#_how_to_convert_an_adoc_file_to_html) for ascii doc code.
