@@ -31,7 +31,9 @@ Please refer [this](https://prj2.fontysvenlo.org/install_asciidoctor.html#_how_t
 
 # How to convert an adoc file to PDF
 To install-
-gem install asciidoctor-pdf --pre
+
+`gem install asciidoctor-pdf --pre`
 
 To generate pdf -
-C:\projects\projectname\docs\src\content>asciidoctor-pdf adminguide.ad -a imagesdir=../asset/img
+
+`C:\projects\projectname\docs\src\content>asciidoctor-pdf adminguide.ad -a imagesdir=../asset/img`
