@@ -30,7 +30,7 @@ E.g. you have a Use case description like:
 Please refer [this](https://prj2.fontysvenlo.org/install_asciidoctor.html#_how_to_convert_an_adoc_file_to_html) for ascii doc code.
 
 # How to convert an adoc file to PDF
-Refer this page to setup it https://asciidoctor.org/docs/asciidoctor-pdf/
+Refer [this page](https://asciidoctor.org/docs/asciidoctor-pdf/)to setup it 
 
 Prerequisites: all that’s needed is Ruby (1.9.3 or above)
 
